@@ -1,0 +1,59 @@
+#shrimp {
+    background-color: #ffb050;
+}
+
+#tableshrimp {
+    border: 7px solid brown;
+    border-radius: 5px;
+    margin-bottom: 31px;
+}
+
+.borders {
+    border: 3px solid red;
+}
+
+.borders2 {
+    border: 3px solid blue;
+}
+
+.borders3 {
+    border: 3px solid yellow;
+}
+
+.borders4 {
+    border: 3px solid #00efff;
+}
+
+.table2 {
+    border: 5px solid #23834c;
+}
+
+#potato {
+    background-color: #fece9f;
+}
+
+#potatotable {
+    border: 7px solid #327915;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.tablepotato2 {
+    border: 7px solid #ff8e8e;
+}
+
+#cake {
+    background-color: #fdc7d9;
+}
+
+#caketable {
+    border: 7px solid #6acf7d;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.tablecake2 {
+     border: 7px solid #7a7af9;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
